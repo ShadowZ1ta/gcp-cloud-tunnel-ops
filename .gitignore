@@ -1,0 +1,24 @@
+# Real client / server configs, local privacy blocklists & secrets (never commit!)
+*.yaml
+*.yml
+*.conf
+*.key
+*.pem
+*.crt
+config.json
+*.bak*
+.env
+.env.*
+.privacy-local-blocklist.txt
+
+# QR codes & screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# OS & Python artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
